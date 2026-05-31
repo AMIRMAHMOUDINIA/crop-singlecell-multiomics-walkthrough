@@ -1,0 +1,6 @@
+cell_type,transcript_module_score,protein_module_score,metabolite_module_score,trait_bridge_score,dominant_layer,trait_hypothesis
+cortex,0.7949733333333333,0.7595066666666667,0.7330622222222222,0.7687222222222222,transcript_module_score,cortex cells show a higher transcript_module_score value in this synthetic table
+epidermis,0.6769707692307693,0.69376,0.6703292307692307,0.710343076923077,protein_module_score,epidermis cells show a higher protein_module_score value in this synthetic table
+meristem,0.7987596491228071,0.7353789473684211,0.6863456140350876,0.7445298245614036,transcript_module_score,meristem cells show a higher transcript_module_score value in this synthetic table
+storage_parenchyma,2.3989267857142855,2.029592857142857,2.1607517857142855,2.1210428571428572,transcript_module_score,storage_parenchyma cells show a higher transcript_module_score value in this synthetic table
+vascular,2.1412771929824563,0.9853701754385965,1.2906157894736843,1.6928842105263158,transcript_module_score,vascular cells show a higher transcript_module_score value in this synthetic table

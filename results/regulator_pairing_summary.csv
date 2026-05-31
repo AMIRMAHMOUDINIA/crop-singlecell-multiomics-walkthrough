@@ -1,0 +1,16 @@
+species,cell_type,top_marker,mean_trait_bridge_score,note
+faba_bean,storage_parenchyma,marker_LEA,2.1210428571428572,synthetic summary
+soybean,storage_parenchyma,marker_LEA,2.048616176470589,synthetic summary
+rice,storage_parenchyma,marker_LEA,2.0360785714285714,synthetic summary
+rice,vascular,marker_SWEET,1.7878348837209304,synthetic summary
+soybean,vascular,marker_SWEET,1.7416586956521738,synthetic summary
+faba_bean,vascular,marker_SWEET,1.6928842105263158,synthetic summary
+rice,meristem,marker_WOX,0.7745719298245615,synthetic summary
+faba_bean,cortex,marker_WOX,0.7687222222222224,synthetic summary
+soybean,meristem,marker_WOX,0.7679745762711864,synthetic summary
+faba_bean,meristem,marker_WOX,0.7445298245614036,synthetic summary
+rice,cortex,marker_PLT,0.7364210526315791,synthetic summary
+faba_bean,epidermis,marker_PLT,0.7103430769230769,synthetic summary
+soybean,cortex,marker_NAC,0.7067000000000002,synthetic summary
+rice,epidermis,marker_PLT,0.6948985074626866,synthetic summary
+soybean,epidermis,marker_PLT,0.6493479166666667,synthetic summary
